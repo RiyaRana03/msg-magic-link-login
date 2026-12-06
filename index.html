@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="MetaSkillGroup">
+    <meta name="description" content="Modern magic link login form built with HTML, CSS and JavaScript.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Link Login</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="login-card">
+    <section class="state-1">
+    <h1>Welcome back</h1>
+    <p>Enter your email and we'll send you a magic link to sign in.</p>
+    
+    <form id="login-form">
+        <label for="email-login">Email address</label>
+        <input name="email" type="email" id="email-login" placeholder="you@example.com" autocomplete="email" required>
+        <p id="error-message" class="error-msg" aria-live="polite"></p>
+        <button type="button" id="fix-btn" class="fix-btn" hidden></button>
+        <button type="submit">Send magic link</button>
+    </form>
+    
+    <div class="divider">
+        <span>or</span>
+    </div>
+    
+    <div class="social-buttons">
+        <button type="button"><i class="fa-brands fa-google" aria-hidden="true"></i> Continue with Google</button>
+        <button type="button"><i class="fa-brands fa-github" aria-hidden="true"></i> Continue with GitHub</button>
+    </div>
+</section>
+    <section class="state-2 inbox-state" hidden>
+        <div class="envelope" aria-hidden="true">
+            <div class="envelope-back"></div>
+            <div class="envelope-paper"></div>
+            <div class="envelope-flap"></div>
+        </div>
+        <h2 tabindex="-1" id="check-inbox">Check your inbox</h2> 
+        <p>We sent a magic link to <strong id="email-check"></strong></p>
+        <a href="#" id="gmail-link" target="_blank" rel="noopener">Open Gmail</a>
+        <a href="#" id="outlook-link" target="_blank" rel="noopener">Open Outlook</a>
+        <a href="#" id="yahoo-link" target="_blank" rel="noopener">Open Yahoo Mail</a>
+        <button type="button" id="resend-btn" ><span class="resend"></span>Resend</button>
+        <button type="button" class="change-email">Change email</button>
+       
+    </section>
+   
+</div>
+<script src="script1.js"></script>
+</body>
+</html>
