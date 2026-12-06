@@ -20,7 +20,7 @@ A modern, responsive passwordless login interface built using HTML, CSS and Java
 - Font Awesome 6
 
 ## Live Demo
-Coming soon!
+https://precious-mandazi-7e3fe6.netlify.app/
 
 ## GitHub Repository
 https://github.com/RiyaRana03/msg-magic-link-login
